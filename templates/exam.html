@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>YouthamExam - Examination</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/exam.css') }}">
+    <script src="{{ url_for('static', filename='js/exam.js') }}" defer></script>
+
+    <meta name="exam-token" content="{{ session.exam_token }}">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">Youtham<span>Exam</span></div>
+        <div class="exam-label">ONLINE EXAMINATION</div>
+    </header>
+
+    <main class="exam-container">
+
+        <section class="student-info">
+
+            <div>
+                <p>STUDENT NAME</p>
+                <h3 id="studentName">{{ student_name }}</h3>
+            </div>
+
+            <div>
+                <p>STUDENT ID</p>
+                <h3 id="studentID">{{ student_id }}</h3>
+            </div>
+
+            <div class="timer-box">
+                <p>TIME REMAINING</p>
+                <h2 id="timer">15:00</h2>
+            </div>
+
+        </section>
+
+        <section class="progress-section">
+
+            <div class="progress-info">
+                <span>Exam Progress</span>
+                <span id="progressText">Question 1 of 3</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+
+        </section>
+
+        <section class="question-card">
+
+            <div class="question-header">
+                <span id="questionNumber">QUESTION 01</span>
+                <span class="question-type">MULTIPLE CHOICE</span>
+            </div>
+
+            <h2 id="questionText"></h2>
+
+            <div id="questionImageContainer" hidden>
+                <img id="questionImage" src="" alt="Question image">
+            </div>
+
+            <div class="options" id="optionsContainer"></div>
+
+            <div class="navigation">
+
+                <button id="previousBtn" class="previous-btn">
+                    ← Previous
+                </button>
+
+                <div class="question-numbers" id="questionNumbers">
+                    <button type="button" class="number">1</button>
+                    <button type="button" class="number">2</button>
+                    <button type="button" class="number">3</button>
+                </div>
+
+                <button id="nextBtn" class="next-btn">
+                    Next →
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="submit-section">
+
+            <div>
+                <h3>Have you finished?</h3>
+                <p>Make sure you have reviewed your answers.</p>
+            </div>
+
+            <button id="submitBtn" class="submit-btn">
+                Submit Exam ✓
+            </button>
+
+        </section>
+
+        <p id="saveStatus" style="text-align:center;color:#9299A3;margin-top:15px;">
+            Loading exam...
+        </p>
+
+    </main>
+
+    <footer>
+        © 2026 YouthamExam. All rights reserved.
+    </footer>
+
+</body>
+</html>

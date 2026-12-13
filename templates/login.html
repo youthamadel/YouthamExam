@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>YouthamExam - Login</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+</head>
+
+<body>
+
+    <div class="page-container">
+
+        <div class="login-card">
+
+            <div class="logo">
+                <span>E</span>
+                <h2>YouthamExam</h2>
+            </div>
+
+            <h1>Enter Your Exam</h1>
+
+            <p class="subtitle">
+                Please enter your information to start the exam.
+            </p>
+
+            {% if error %}
+                <p class="login-error">
+                    {{ error }}
+                </p>
+            {% endif %}
+
+            <form id="examLoginForm" action="/login" method="POST">
+
+                <div class="input-group">
+
+                    <label for="studentID">Student ID</label>
+
+                    <input
+                        name="student_id"
+                        type="text"
+                        id="studentID"
+                        placeholder="20260001"
+                        required
+                    >
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="password">Password</label>
+
+                    <input
+                        name="password"
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+
+                </div>
+
+                <button type="submit" class="login-btn">
+                    Enter Exam
+                </button>
+
+            </form>
+
+            <p class="footer-text">
+                © 2026 YouthamExam. All rights reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

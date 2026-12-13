@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0B0D10;
+    color: #F5F6F8;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #292D33;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span,
+.welcome h1 span {
+    color: #00BCEB;
+}
+
+.nav-text {
+    color: #9299A3;
+    font-size: 14px;
+}
+
+.container {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.welcome {
+    margin-bottom: 35px;
+    max-width: 600px;
+}
+
+.subtitle {
+    color: #00C99A;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.welcome h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.description {
+    color: #9299A3;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.card {
+    background-color: #15181D;
+    border: 1px solid #292D33;
+    border-radius: 18px;
+    padding: 40px 30px;
+    width: 100%;
+    max-width: 430px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-icon {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #9299A3;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.start-btn {
+    text-decoration: none;
+    background-color: #00BCEB;
+    color: #0B0D10;
+    border: none;
+    border-radius: 9px;
+    padding: 15px 25px;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-bottom: 15px;
+}
+
+.start-btn:hover {
+    background-color: #0072c9;
+    transform: translateY(-2px);
+}
+
+.start-btn span {
+    margin-left: 8px;
+}
+
+.create-btn {
+    text-decoration: none;
+    background-color: #00C99A;
+    color: #0B0D10;
+    border: none;
+    border-radius: 9px;
+    padding: 15px 25px;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.create-btn:hover {
+    background-color: #25a951;
+    transform: translateY(-2px);
+}
+
+.create-btn span {
+    margin-left: 8px;
+}
+
+.secure {
+    color: #9299A3;
+    font-size: 12px;
+    margin-top: 22px;
+}
+
+.secure span {
+    color: #00C99A;
+    margin-right: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #626A75;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 20px;
+    }
+
+    .nav-text {
+        font-size: 11px;
+    }
+
+    .welcome h1 {
+        font-size: 42px;
+    }
+
+    .card {
+        padding: 30px 20px;
+    }
+}
